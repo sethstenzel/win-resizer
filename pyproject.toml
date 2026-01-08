@@ -1,0 +1,13 @@
+[project]
+name = "win-resizer"
+version = "0.1.0"
+description = "Windows resizer and centering tool for Windows 11"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "auto-py-to-exe>=2.48.1",
+    "nicegui>=2.9.0",
+    "pywebview>=6.1",
+    "pywin32>=306",
+    "screeninfo>=0.8.1",
+]
